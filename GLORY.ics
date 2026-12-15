@@ -8,20 +8,20 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:https://glorykickboxing.com/news/glory-collision-10-results
 SUMMARY:COLLISION 10 Results Back to newsGLORY COLLISION 10
-DTSTAMP:20261214T202725Z
+DTSTAMP:20261215T182859Z
 DTSTART:20271212T000000Z
 DESCRIPTION:https://glorykickboxing.com/news/glory-collision-10-results\n\n
-	Accurate as of Dec 14\, 8:27 PM UTC
+	Accurate as of Dec 15\, 6:29 PM UTC
 LOCATION:Arnhem
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://glorykickboxing.com/news/dazn-the-new-home-of-glory-in-the-netherlands
 SUMMARY:GLORY 111 on February 6
-DTSTAMP:20261214T202725Z
+DTSTAMP:20261215T182859Z
 DTSTART:20270116T000000Z
 DESCRIPTION:https://glorykickboxing.com/news/dazn-the-new-home-of-glory-in-
-	the-netherlands\n\nAccurate as of Dec 14\, 8:27 PM UTC
+	the-netherlands\n\nAccurate as of Dec 15\, 6:29 PM UTC
 LOCATION:January
 DURATION:PT3H
 END:VEVENT
