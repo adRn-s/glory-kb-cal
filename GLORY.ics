@@ -8,10 +8,10 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:https://glorykickboxing.com/news/dazn-the-new-home-of-glory-in-the-netherlands
 SUMMARY:GLORY 111 on February 6
-DTSTAMP:20261219T163359Z
+DTSTAMP:20261219T224711Z
 DTSTART:20270116T000000Z
 DESCRIPTION:https://glorykickboxing.com/news/dazn-the-new-home-of-glory-in-
-	the-netherlands\n\nAccurate as of Dec 19\, 4:34 PM UTC
+	the-netherlands\n\nAccurate as of Dec 19\, 10:47 PM UTC
 LOCATION:January
 DURATION:PT3H
 END:VEVENT
