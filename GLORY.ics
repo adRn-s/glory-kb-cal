@@ -8,21 +8,21 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:https://glorykickboxing.com/news/dazn-the-new-home-of-glory-in-the-netherlands
 SUMMARY:GLORY 111 on February 6
-DTSTAMP:20261225T210728Z
+DTSTAMP:20261226T044404Z
 DTSTART:20270116T000000Z
 DESCRIPTION:https://glorykickboxing.com/news/dazn-the-new-home-of-glory-in-
-	the-netherlands\n\nAccurate as of Dec 25\, 9:07 PM UTC
+	the-netherlands\n\nAccurate as of Dec 26\, 4:44 AM UTC
 LOCATION:January
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://glorykickboxing.com/news/mory-kromah-will-face-tarik-khbabez-for-the-heavyweight-title-at-collision-11
 SUMMARY:COLLISION 11 Back to newsKromah will face Khbabez
-DTSTAMP:20261225T210728Z
+DTSTAMP:20261226T044404Z
 DTSTART:20270612T000000Z
 DESCRIPTION:https://glorykickboxing.com/news/mory-kromah-will-face-tarik-kh
-	babez-for-the-heavyweight-title-at-collision-11\n\nAccurate as of Dec 25\,
-	 9:07 PM UTC
+	babez-for-the-heavyweight-title-at-collision-11\n\nAccurate as of Dec 26\,
+	 4:44 AM UTC
 LOCATION:COLLISION
 DURATION:PT3H
 END:VEVENT
